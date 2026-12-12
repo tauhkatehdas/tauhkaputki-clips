@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "Yllätyskäänne: virkamiesten avustusehdotus ei kelpaa Rydmanille – aikoo julkaista omansa lähiaikoina",
+    "who": "Riikka Purra",
+    "source": "yle_rss",
+    "date": "2026-12-01",
+    "session": null,
+    "party": "PS",
+    "program_id": "yle_rss_https://yle.fi/a/74-20260013",
+    "headline_count": 1,
+    "sources": [
+      "https://yle.fi/a/74-20260013?origin=rss"
+    ]
+  },
+  "quote": "• Yllätyskäänne: virkamiesten avustusehdotus ei kelpaa Rydmanille – aikoo julkaista omansa lähiaikoina",
+  "based": {
+    "genre": "contradiction",
+    "direction": "right",
+    "score": 7,
+    "label": "LEAN",
+    "reason": "Ministeri Purra hylkää virkamiesten laadittavan avustusehdotuksen ja aikoo esittää oman, mikä osoittaa epäluottamusta virkamieslaitokseen ja poliittista ristiriitaa.",
+    "hook": "Purra hylkää virkamiesehdotuksen – julkaisee oman",
+    "hashtags": [
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#suomi",
+      "#politiikka",
+      "#uutiset",
+      "#purra",
+      "#riikkapurra",
+      "#ps",
+      "#yle"
+    ]
+  },
+  "recommended_style": "asis",
+  "hook_overlay": false,
+  "clip": "headline_purra_20261202_001600.mp4",
+  "style": "montagenews",
+  "duration": 16.0,
+  "template": "montagenews",
+  "created_at": "2026-12-02T00:16:37.664940+00:00"
+}
