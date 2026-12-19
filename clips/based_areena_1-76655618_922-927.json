@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "A-studio: A-Talk: Miten autoilua pitäisi verottaa?",
+    "who": "Jani Mäkelä, Antti Kurvinen, Saara Hyrkkö, Timo Furuholm",
+    "source": "areena",
+    "date": null,
+    "session": null,
+    "participants": [
+      {
+        "name": "Jani Mäkelä",
+        "role": "kansanedustajat",
+        "party": "ps",
+        "org": null,
+        "direction": "right"
+      },
+      {
+        "name": "Antti Kurvinen",
+        "role": null,
+        "party": "kesk",
+        "org": null,
+        "direction": "unknown"
+      },
+      {
+        "name": "Saara Hyrkkö",
+        "role": null,
+        "party": "vihr",
+        "org": null,
+        "direction": "left"
+      },
+      {
+        "name": "Timo Furuholm",
+        "role": null,
+        "party": "vas",
+        "org": null,
+        "direction": "left"
+      }
+    ],
+    "host": "Annika Damström",
+    "program_id": "1-76655618",
+    "areena": "https://areena.yle.fi/1-76655618 (922s–927s)"
+  },
+  "quote": "Valtion taloustilanne on niin huono, ettei ole varaa olla keräämättä veroja.",
+  "based": {
+    "genre": "none",
+    "direction": "unknown",
+    "score": 1,
+    "label": "FLOP",
+    "reason": "Yksinkertainen, suora väite ilman haastattelijan kysymystä tai kiertoa, ei ramblingia.",
+    "hook": "Miksi verot on pakko nostaa nyt?",
+    "hashtags": [
+      "#talouspolitiikka",
+      "#verot",
+      "#valtiontalous",
+      "#kansanedustajat",
+      "#politiikka",
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#explorepage"
+    ]
+  },
+  "rubric_version": "c45740e6e99d",
+  "answer_start": 2.88
+}

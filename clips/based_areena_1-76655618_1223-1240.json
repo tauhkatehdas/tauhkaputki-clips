@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "A-studio: A-Talk: Miten autoilua pitäisi verottaa?",
+    "who": "Jani Mäkelä, Antti Kurvinen, Saara Hyrkkö, Timo Furuholm",
+    "source": "areena",
+    "date": null,
+    "session": null,
+    "participants": [
+      {
+        "name": "Jani Mäkelä",
+        "role": "kansanedustajat",
+        "party": "ps",
+        "org": null,
+        "direction": "right"
+      },
+      {
+        "name": "Antti Kurvinen",
+        "role": null,
+        "party": "kesk",
+        "org": null,
+        "direction": "unknown"
+      },
+      {
+        "name": "Saara Hyrkkö",
+        "role": null,
+        "party": "vihr",
+        "org": null,
+        "direction": "left"
+      },
+      {
+        "name": "Timo Furuholm",
+        "role": null,
+        "party": "vas",
+        "org": null,
+        "direction": "left"
+      }
+    ],
+    "host": "Annika Damström",
+    "program_id": "1-76655618",
+    "areena": "https://areena.yle.fi/1-76655618 (1223s–1240s)"
+  },
+  "quote": "Se hävisikin ruudusta. -Muistetaan, muistetaan. Renkaista siellä puhuttiin. Nastoista, jotka kuluttavat teitä nekin. Mennään eteenpäin: bensavero eli polttoainevero näin korrektisti sanottuna.",
+  "based": {
+    "genre": "ramble",
+    "direction": "unknown",
+    "score": 2,
+    "label": "FLOP",
+    "reason": "Ei haastattelukysymystä eikä poliitikkoa, joka kiertäisi vastausta; vain ohjelmanjuontajan siirtymä aiheesta toiseen.",
+    "hook": "Miksi puhutaan bensasta, ei nastoista?",
+    "hashtags": [
+      "#bensavero",
+      "#politiikka",
+      "#verot",
+      "#talous",
+      "#yleradio",
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#explorepage"
+    ]
+  },
+  "recommended_style": "hopelesscore",
+  "rubric_version": "c45740e6e99d",
+  "answer_start": 3.68
+}

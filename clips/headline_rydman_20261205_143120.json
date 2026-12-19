@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "Analyysi: Kansliapäällikön syyllistäminen on Rydmanin poliittinen harhautus",
+    "who": "Wille Rydman",
+    "source": "yle_rss",
+    "date": "2026-12-04",
+    "session": null,
+    "party": "PS",
+    "program_id": "yle_rss_https://yle.fi/a/74-20260677",
+    "headline_count": 1,
+    "sources": [
+      "https://yle.fi/a/74-20260677?origin=rss"
+    ]
+  },
+  "quote": "• Analyysi: Kansliapäällikön syyllistäminen on Rydmanin poliittinen harhautus",
+  "based": {
+    "genre": "contradiction",
+    "direction": "right",
+    "score": 8,
+    "label": "BASED",
+    "reason": "Analyysi arvioi Rydmanin toiminnan poliittiseksi harhautukseksi ja vastuun siirroksi.",
+    "hook": "Analyysi: Rydman harhailee poliittisesti",
+    "hashtags": [
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#suomi",
+      "#politiikka",
+      "#uutiset",
+      "#rydman",
+      "#willerydman",
+      "#ps",
+      "#yle"
+    ]
+  },
+  "recommended_style": "asis",
+  "hook_overlay": false,
+  "clip": "headline_rydman_20261205_143120.mp4",
+  "style": "montagenews",
+  "duration": 16.0,
+  "template": "montagenews",
+  "created_at": "2026-12-05T14:32:09.350424+00:00"
+}

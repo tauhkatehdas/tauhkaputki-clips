@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "Orpo-ratkaisu linjaa, että tuttu saa olla ja rahaakin ottaa, mutta liika on liikaa – näin arvioivat oikeusoppineet",
+    "who": "Petteri Orpo",
+    "source": "yle_rss",
+    "date": "2026-12-10",
+    "session": null,
+    "party": "Kok.",
+    "program_id": "yle_rss_https://yle.fi/a/74-20261675",
+    "headline_count": 1,
+    "sources": [
+      "https://yle.fi/a/74-20261675?origin=rss"
+    ]
+  },
+  "quote": "• Orpo-ratkaisu linjaa, että tuttu saa olla ja rahaakin ottaa, mutta liika on liikaa – näin arvioivat oikeusoppineet",
+  "based": {
+    "genre": "contradiction",
+    "direction": "right",
+    "score": 7,
+    "label": "LEAN",
+    "reason": "Oikeusoppineet arvioivat, että oikeuskansleri on taputellut Orpon esteellisyyden kysymyksen, mikä viittaa kriittiseen arviointiin pääministerin toiminnasta.",
+    "hook": "Oikeusoppineet: Orpoa taputeltu",
+    "hashtags": [
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#suomi",
+      "#politiikka",
+      "#uutiset",
+      "#orpo",
+      "#petteriorpo",
+      "#kok",
+      "#yle"
+    ]
+  },
+  "recommended_style": "asis",
+  "hook_overlay": false,
+  "clip": "headline_orpo_20261210_210338.mp4",
+  "style": "montagenews",
+  "duration": 16.0,
+  "template": "montagenews",
+  "created_at": "2026-12-10T21:04:16.927306+00:00"
+}
