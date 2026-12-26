@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "Maahanmuuttajia ja muita kotkalaisia auttava järjestö jää ilman rahaa, jos ministeri Rydmanin lista toteutuu",
+    "who": "Wille Rydman",
+    "source": "yle_rss",
+    "date": "2026-12-10",
+    "session": null,
+    "party": "PS",
+    "program_id": "yle_rss_https://yle.fi/a/74-20261713",
+    "headline_count": 1,
+    "sources": [
+      "https://yle.fi/a/74-20261713?origin=rss"
+    ]
+  },
+  "quote": "• Maahanmuuttajia ja muita kotkalaisia auttava järjestö jää ilman rahaa, jos ministeri Rydmanin lista toteutuu",
+  "based": {
+    "genre": "contradiction",
+    "direction": "right",
+    "score": 9,
+    "label": "BASED",
+    "reason": "Uutinen kertoo konkreettisesti yhdistyksen (Kaakonkulman kulttuurimylly) uhkaantuneesta toiminnasta Rydmanin leikkauslistan vuoksi, mikä on kovasti negatiivista ministerille.",
+    "hook": "Rydmanin lista uhkaa Kotkan yhdistystä",
+    "hashtags": [
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#suomi",
+      "#politiikka",
+      "#uutiset",
+      "#rydman",
+      "#willerydman",
+      "#ps",
+      "#yle"
+    ]
+  },
+  "recommended_style": "asis",
+  "hook_overlay": false,
+  "clip": "headline_rydman_20261210_210416.mp4",
+  "style": "montagenews",
+  "duration": 16.0,
+  "template": "montagenews",
+  "created_at": "2026-12-10T21:04:54.781791+00:00"
+}

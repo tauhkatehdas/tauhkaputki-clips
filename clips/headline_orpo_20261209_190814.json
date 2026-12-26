@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "Analyysi: Zelenskyi ja Orpo ovat eri mieltä, vaikka sanovat olevansa samaa mieltä",
+    "who": "Petteri Orpo",
+    "source": "yle_rss",
+    "date": "2026-12-08",
+    "session": null,
+    "party": "Kok.",
+    "program_id": "yle_rss_https://yle.fi/a/74-20261349",
+    "headline_count": 1,
+    "sources": [
+      "https://yle.fi/a/74-20261349?origin=rss"
+    ]
+  },
+  "quote": "• Analyysi: Zelenskyi ja Orpo ovat eri mieltä, vaikka sanovat olevansa samaa mieltä",
+  "based": {
+    "genre": "contradiction",
+    "direction": "right",
+    "score": 6,
+    "label": "LEAN",
+    "reason": "Analyysi osoittaa pääministerin Orpon ja presidentti Zelenskyin välisen ristiriidan Ukrainan laivaiskuista.",
+    "hook": "Orpo ja Zelenskyi ristiriidassa",
+    "hashtags": [
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#suomi",
+      "#politiikka",
+      "#uutiset",
+      "#orpo",
+      "#petteriorpo",
+      "#kok",
+      "#yle"
+    ]
+  },
+  "recommended_style": "asis",
+  "hook_overlay": false,
+  "clip": "headline_orpo_20261209_190814.mp4",
+  "style": "montagenews",
+  "duration": 16.0,
+  "template": "montagenews",
+  "created_at": "2026-12-09T19:08:46.000960+00:00"
+}

@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "A-studio: A-Talk: Miten autoilua pitäisi verottaa?",
+    "who": "Jani Mäkelä, Antti Kurvinen, Saara Hyrkkö, Timo Furuholm",
+    "source": "areena",
+    "date": null,
+    "session": null,
+    "participants": [
+      {
+        "name": "Jani Mäkelä",
+        "role": "kansanedustajat",
+        "party": "ps",
+        "org": null,
+        "direction": "right"
+      },
+      {
+        "name": "Antti Kurvinen",
+        "role": null,
+        "party": "kesk",
+        "org": null,
+        "direction": "unknown"
+      },
+      {
+        "name": "Saara Hyrkkö",
+        "role": null,
+        "party": "vihr",
+        "org": null,
+        "direction": "left"
+      },
+      {
+        "name": "Timo Furuholm",
+        "role": null,
+        "party": "vas",
+        "org": null,
+        "direction": "left"
+      }
+    ],
+    "host": "Annika Damström",
+    "program_id": "1-76655618",
+    "areena": "https://areena.yle.fi/1-76655618 (2244s–2268s)"
+  },
+  "quote": "Aivan epäreilu ajatus. -Jani Mäkelä ja sitten Saara Hyrkkö. Täydennän äskeistä. Valtio ylläpitää teitä verovaroin. Rahan kerääminen muitten paikkakuntien asukkailta on varsin erikoinen ajatus, jota en voisi kannattaa. - Kyse ei ole siitä, että poliitikot määrittävät auton tarpeen.",
+  "based": {
+    "genre": "none",
+    "direction": "right",
+    "score": 4,
+    "label": "MEH",
+    "reason": "Mäkelä ei vastaa kysymykseen vaan toistaa valmiin linjan verovaroista ilman konkreettista argumenttia.",
+    "hook": "Mäkelä kiertää kysymyksen verovaroilla",
+    "hashtags": [
+      "#politiikka",
+      "#verot",
+      "#kuntarahoitus",
+      "#perussuomalaiset",
+      "#ramble",
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#explorepage"
+    ]
+  },
+  "rubric_version": "c45740e6e99d",
+  "answer_start": 19.64,
+  "turns": [
+    19.64
+  ]
+}
