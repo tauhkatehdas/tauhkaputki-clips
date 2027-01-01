@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "HS:n mielipidekysely: Enemmistö arvioi Orpon hoitaneen työnsä huonosti",
+    "who": "Petteri Orpo",
+    "source": "yle_rss",
+    "date": "2026-12-22",
+    "session": null,
+    "party": "Kok.",
+    "program_id": "yle_rss_https://yle.fi/a/74-20263579",
+    "headline_count": 1,
+    "sources": [
+      "https://yle.fi/a/74-20263579?origin=rss"
+    ]
+  },
+  "quote": "• HS:n mielipidekysely: Enemmistö arvioi Orpon hoitaneen työnsä huonosti",
+  "based": {
+    "genre": "contradiction",
+    "direction": "right",
+    "score": 8,
+    "label": "BASED",
+    "reason": "Suuri enemmistö (61 %) arvioi pääministerin työnteon huonoksi, mikä on suora ja kova julkisen luottamuksen romahdus.",
+    "hook": "61 %: Orpo on epäonnistunut",
+    "hashtags": [
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#suomi",
+      "#politiikka",
+      "#uutiset",
+      "#orpo",
+      "#petteriorpo",
+      "#kok",
+      "#yle"
+    ]
+  },
+  "recommended_style": "asis",
+  "hook_overlay": false,
+  "clip": "headline_orpo_20261222_125042.mp4",
+  "style": "montagenews",
+  "duration": 16.0,
+  "template": "montagenews",
+  "created_at": "2026-12-22T12:51:32.737762+00:00"
+}

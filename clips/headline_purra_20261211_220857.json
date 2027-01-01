@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "Rydmanin lista julki: maahanmuuttajajärjestöiltä ja Setalta avustukset pois – tätä mieltä hallituskumppanit ovat",
+    "who": "Riikka Purra",
+    "source": "yle_rss",
+    "date": "2026-12-10",
+    "session": null,
+    "party": "PS",
+    "program_id": "yle_rss_https://yle.fi/a/74-20261619",
+    "headline_count": 1,
+    "sources": [
+      "https://yle.fi/a/74-20261619?origin=rss"
+    ]
+  },
+  "quote": "• Rydmanin lista julki: maahanmuuttajajärjestöiltä ja Setalta avustukset pois – tätä mieltä hallituskumppanit ovat",
+  "based": {
+    "genre": "contradiction",
+    "direction": "right",
+    "score": 7,
+    "label": "LEAN",
+    "reason": "Uutinen korostaa Rydmanin listausta, joka kohdistuu maahanmuuttaja- ja SETA-järjestöihin, ja hallituskumppanien kriittisiä kommentteja siihen, mikä heijastaa huonosti Purraa hallituksen jäsenenä.",
+    "hook": "Hallituskumppanit kritisoivat Rydmania",
+    "hashtags": [
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#suomi",
+      "#politiikka",
+      "#uutiset",
+      "#purra",
+      "#riikkapurra",
+      "#ps",
+      "#yle"
+    ]
+  },
+  "recommended_style": "asis",
+  "hook_overlay": false,
+  "clip": "headline_purra_20261211_220857.mp4",
+  "style": "montagenews",
+  "duration": 16.0,
+  "template": "montagenews",
+  "created_at": "2026-12-11T22:09:32.140949+00:00"
+}

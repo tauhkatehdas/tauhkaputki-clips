@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "A-studio: A-Talk: Miten autoilua pitäisi verottaa?",
+    "who": "Jani Mäkelä, Antti Kurvinen, Saara Hyrkkö, Timo Furuholm",
+    "source": "areena",
+    "date": null,
+    "session": null,
+    "participants": [
+      {
+        "name": "Jani Mäkelä",
+        "role": "kansanedustajat",
+        "party": "ps",
+        "org": null,
+        "direction": "right"
+      },
+      {
+        "name": "Antti Kurvinen",
+        "role": null,
+        "party": "kesk",
+        "org": null,
+        "direction": "unknown"
+      },
+      {
+        "name": "Saara Hyrkkö",
+        "role": null,
+        "party": "vihr",
+        "org": null,
+        "direction": "left"
+      },
+      {
+        "name": "Timo Furuholm",
+        "role": null,
+        "party": "vas",
+        "org": null,
+        "direction": "left"
+      }
+    ],
+    "host": "Annika Damström",
+    "program_id": "1-76655618",
+    "areena": "https://areena.yle.fi/1-76655618 (2108s–2124s)"
+  },
+  "quote": "Toimittajan tenttauksessa tuli esille ilmoitusasiat. - Toivottavasti täytät veroilmoituksen oikein. -Se voi olla vaikeaa toteuttaa. En ole kilometriveron fani, mutta meillä ei ole virallista kantaa.",
+  "based": {
+    "genre": "ramble",
+    "direction": "unknown",
+    "score": 3,
+    "label": "MEH",
+    "reason": "Vastaus on lyhyt ja suora, ei näkyvää kääntymistä tai täytekemista.",
+    "hook": "Vastaus kilometriveroon: ei kantaa",
+    "hashtags": [
+      "#kilometrivero",
+      "#verot",
+      "#politiikka",
+      "#haastattelu",
+      "#keskusta",
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#explorepage"
+    ]
+  },
+  "recommended_style": "hopelesscore",
+  "rubric_version": "c45740e6e99d",
+  "answer_start": 4.72,
+  "turns": [
+    4.72
+  ]
+}

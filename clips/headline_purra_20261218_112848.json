@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "title": "Historiallinen voitto järjestöille: Orpon hallituksen suunnitelma on lainvastainen, linjaa korkein hallinto-oikeus",
+    "who": "Riikka Purra",
+    "source": "yle_rss",
+    "date": "2026-12-17",
+    "session": null,
+    "party": "PS",
+    "program_id": "yle_rss_https://yle.fi/a/74-20262959",
+    "headline_count": 1,
+    "sources": [
+      "https://yle.fi/a/74-20262959?origin=rss"
+    ]
+  },
+  "quote": "• Historiallinen voitto järjestöille: Orpon hallituksen suunnitelma on lainvastainen, linjaa korkein hallinto-oikeus",
+  "based": {
+    "genre": "contradiction",
+    "direction": "right",
+    "score": 8,
+    "label": "BASED",
+    "reason": "Korkein hallinto-oikeus on tuominnut Orpon hallituksen suunnitelman lainvastavaksi, mikä on vakava oikeudellinen ja poliittinen tappio Purran johdolle.",
+    "hook": "KHO: Hallituksen suunnitelma lainvastainen",
+    "hashtags": [
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#suomi",
+      "#politiikka",
+      "#uutiset",
+      "#purra",
+      "#riikkapurra",
+      "#ps",
+      "#yle"
+    ]
+  },
+  "recommended_style": "asis",
+  "hook_overlay": false,
+  "clip": "headline_purra_20261218_112848.mp4",
+  "style": "montagenews",
+  "duration": 16.0,
+  "template": "montagenews",
+  "created_at": "2026-12-18T11:29:24.763322+00:00"
+}

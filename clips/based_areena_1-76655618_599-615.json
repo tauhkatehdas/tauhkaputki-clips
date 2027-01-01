@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "A-studio: A-Talk: Miten autoilua pitäisi verottaa?",
+    "who": "Jani Mäkelä, Antti Kurvinen, Saara Hyrkkö, Timo Furuholm",
+    "source": "areena",
+    "date": null,
+    "session": null,
+    "participants": [
+      {
+        "name": "Jani Mäkelä",
+        "role": "kansanedustajat",
+        "party": "ps",
+        "org": null,
+        "direction": "right"
+      },
+      {
+        "name": "Antti Kurvinen",
+        "role": null,
+        "party": "kesk",
+        "org": null,
+        "direction": "unknown"
+      },
+      {
+        "name": "Saara Hyrkkö",
+        "role": null,
+        "party": "vihr",
+        "org": null,
+        "direction": "left"
+      },
+      {
+        "name": "Timo Furuholm",
+        "role": null,
+        "party": "vas",
+        "org": null,
+        "direction": "left"
+      }
+    ],
+    "host": "Annika Damström",
+    "program_id": "1-76655618",
+    "areena": "https://areena.yle.fi/1-76655618 (599s–615s)"
+  },
+  "quote": "Ensinnäkin minusta on hyvä, että keskusta on tunnustanut tosiasiat ja sanonut sen ääneen. Verotulot sukeltaa, se pitäisi kaikkien tunnustaa. Liikenteen verotus täytyy uudistaa. Muuten verotulot sakkaa.",
+  "based": {
+    "genre": "ramble",
+    "direction": "right",
+    "score": 2,
+    "label": "FLOP",
+    "reason": "Vastaus on suora ja on-topic, ei näkyvää kiertoa tai väistelyä.",
+    "hook": "Mäkelä myöntää verotulojen putoamisen",
+    "hashtags": [
+      "#verot",
+      "#liikenneverotus",
+      "#valtiontalous",
+      "#ps",
+      "#politiikka",
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#explorepage"
+    ]
+  },
+  "recommended_style": "hopelesscore",
+  "rubric_version": "c45740e6e99d",
+  "answer_start": 2.24
+}

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "A-studio: A-Talk: Miten autoilua pitäisi verottaa?",
+    "who": "Jani Mäkelä, Antti Kurvinen, Saara Hyrkkö, Timo Furuholm",
+    "source": "areena",
+    "date": null,
+    "session": null,
+    "participants": [
+      {
+        "name": "Jani Mäkelä",
+        "role": "kansanedustajat",
+        "party": "ps",
+        "org": null,
+        "direction": "right"
+      },
+      {
+        "name": "Antti Kurvinen",
+        "role": null,
+        "party": "kesk",
+        "org": null,
+        "direction": "unknown"
+      },
+      {
+        "name": "Saara Hyrkkö",
+        "role": null,
+        "party": "vihr",
+        "org": null,
+        "direction": "left"
+      },
+      {
+        "name": "Timo Furuholm",
+        "role": null,
+        "party": "vas",
+        "org": null,
+        "direction": "left"
+      }
+    ],
+    "host": "Annika Damström",
+    "program_id": "1-76655618",
+    "areena": "https://areena.yle.fi/1-76655618 (987s–998s)"
+  },
+  "quote": "Autoilun verotulot teiden kunnostukseen puhuttaa chatissä. Harvinaista, että PS ja vihreät ovat jostain samaa mieltä. Saara Hyrkkö, jatka.",
+  "based": {
+    "genre": "based",
+    "direction": "left",
+    "score": 4,
+    "label": "MEH",
+    "reason": "Vihreiden edustaja Saara Hyrkkö myöntää harvinaisen yhtäläisyyden perussuomalaisten kanssa autoverotuksessa, mikä on vasemmistolaisen rehellinen tunnustus ristiriidasta.",
+    "hook": "Kun vihreät ja PS sopivat",
+    "hashtags": [
+      "#autoverotus",
+      "#vihreät",
+      "#perussuomalaiset",
+      "#yhteinenpinta",
+      "#politiikka",
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#explorepage"
+    ]
+  },
+  "recommended_style": "deepfried",
+  "rubric_version": "c45740e6e99d",
+  "answer_start": 5.16
+}

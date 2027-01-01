@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Suomen talous, kuvaajina",
+    "who": "Tilastokeskus",
+    "source": "statfi",
+    "date": "2026-12-18",
+    "session": null,
+    "participants": null,
+    "host": null,
+    "figures": [
+      {
+        "figure_id": "cm1uczju07oim07w1jwgvrx7c",
+        "saved_query_id": "28f2fade-1ab9-4541-a8f3-ef03aefbf39a",
+        "statistic": "Neljännesvuositilinpito",
+        "slug": "ntp",
+        "title": "Bruttokansantuotteen volyymin muutos edellisestä neljänneksestä (kausitasoitettu) 2000Q1-2026Q3",
+        "table": "132h.px",
+        "published": "2026-12-18",
+        "latest_period": "3/2026",
+        "stat_line": "Bruttokansantuotteen volyymin muutos edellisestä neljänneksestä (kausitasoitettu) 0,29 % — ▲ 0,34 % vuodessa",
+        "score": 3
+      }
+    ]
+  },
+  "quote": "Bruttokansantuotteen volyymin muutos edellisestä neljänneksestä (kausitasoitettu) 0,29 % — ▲ 0,34 % vuodessa",
+  "based": {
+    "genre": "statfi",
+    "direction": "unknown",
+    "score": 3,
+    "label": "FLOP",
+    "reason": "tavanomainen lukema, ei ennätystä eikä poikkeuksellista muutosta",
+    "hook": "Hyviä uutisia. Nauti niistä nopeasti.",
+    "hashtags": [
+      "#talous",
+      "#suomi",
+      "#tilastokeskus",
+      "#bkt",
+      "#fyp",
+      "#viral",
+      "#trending",
+      "#explorepage"
+    ]
+  },
+  "recommended_style": "asis",
+  "hook_overlay": false
+}
